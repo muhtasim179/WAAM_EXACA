@@ -1,0 +1,32 @@
+{
+  "grains per 1000 um2": {
+    "mean": 10.77,
+    "low": 9.2,
+    "high": 12.41
+  },
+  "mean grain area (um2)": {
+    "mean": 82.6,
+    "low": 71.5,
+    "high": 94.9
+  },
+  "area grown from the plate": {
+    "mean": 0.444,
+    "low": 0.325,
+    "high": 0.563
+  },
+  "area of round grains": {
+    "mean": 0.334,
+    "low": 0.247,
+    "high": 0.451
+  },
+  "grain length / width": {
+    "mean": 2.38,
+    "low": 2.08,
+    "high": 2.68
+  },
+  "grain tilt from vertical (deg)": {
+    "mean": 53.0,
+    "low": 47.4,
+    "high": 58.8
+  }
+}

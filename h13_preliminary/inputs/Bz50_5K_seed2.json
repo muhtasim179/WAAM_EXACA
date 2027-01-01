@@ -1,0 +1,13 @@
+{
+   "SimulationType": "FromFile",
+   "MaterialFileName": "H13.json",
+   "GrainOrientationFile": "GrainOrientationVectors.csv",
+   "RandomSeed": 2,
+   "Domain": {"CellSize": 10, "TimeStep": 100, "NumberOfLayers": 1, "LayerOffset": 0},
+   "Nucleation": {"Density": 1, "MeanUndercooling": 5, "StDev": 0.5},
+   "TemperatureData": {"LayerwiseTempRead": false, "TemperatureFiles": ["Bz50.catemp"],
+                       "YRegion": [-0.0037, 0.0042]},
+   "Substrate": {"SubstrateFilename": "plate_seed2.vtk", "BaseplateTopZ": 0.0031, "BaseplateBottomZ": -0.0017},
+   "Printing": {"PathToOutput": "./", "OutputFile": "Bz50_5K_seed2", "PrintBinary": true, "PrintExaConstitSize": 0,
+                "Interlayer": {"Fields": ["GrainID", "LayerID", "GrainMisorientation"]}}
+}

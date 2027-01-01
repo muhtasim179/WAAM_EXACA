@@ -1,0 +1,9 @@
+# files made by the runs (large; run.sh makes them again)
+runs/
+
+# data that is not mine to share
+ExaCA-Data/
+*.ctf
+cfd/
+
+__pycache__/

@@ -1,0 +1,9 @@
+{
+  "power_W": 179.2,
+  "speed_m_s": 0.8,
+  "pool_width_um": 123,
+  "pool_depth_um": 36,
+  "absorptivity": 0.35214,
+  "beam_radius_um": 62.695,
+  "length_um": 500
+}

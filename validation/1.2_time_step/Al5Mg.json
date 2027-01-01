@@ -1,0 +1,11 @@
+{
+  "_comment": "Growth law of Al6061 from Kanak et al. (2025), Table 1, used here for Al-5Mg. Only for the time-step check.",
+  "function": "cubic",
+  "coefficients": {
+    "A": -1.50863e-05,
+    "B": 0.00367154,
+    "C": 0.0190518,
+    "D": -0.0255361
+  },
+  "freezing_range": 91.0
+}
